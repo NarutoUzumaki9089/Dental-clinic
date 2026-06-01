@@ -7,6 +7,7 @@ import AppointmentModal from '@/components/ui/AppointmentModal'
 import FadeUp from '@/components/ui/FadeUp'
 import ImagePlaceholder from '@/components/ui/ImagePlaceholder'
 import { CLINIC } from '@/content/clinic'
+import Image from 'next/image'
 
 export default function AboutClient() {
   const [bookingOpen, setBookingOpen] = useState(false)
@@ -42,12 +43,17 @@ export default function AboutClient() {
             <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
 
               <FadeUp className="relative lg:sticky lg:top-24">
-                <ImagePlaceholder
-                  label="Dr. Meera Sharma portrait"
-                  hint="Recommended: 700 × 900 px"
-                  className="w-full max-w-[420px] mx-auto lg:mx-0"
-                  aspectRatio="3/4"
-                />
+                <div
+                      className="relative w-full max-w-[420px] mx-auto lg:mx-0 overflow-hidden rounded-[24px]"
+                      style={{ aspectRatio: '3/4' }}
+          >
+                    <Image
+                         src={CLINIC.doctor.image}
+                         alt={CLINIC.doctor.name}
+                         fill
+                         className="object-cover"
+                    />
+               </div>
               </FadeUp>
 
               <FadeUp delay={0.1}>

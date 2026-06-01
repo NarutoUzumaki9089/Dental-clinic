@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { GALLERY } from '@/content/gallery'
 import FadeUp from '@/components/ui/FadeUp'
 import SectionHeader from '@/components/ui/SectionHeader'
+import Image from 'next/image'
 
 export default function GallerySection() {
   // Show first 6 items on home page
@@ -37,14 +38,13 @@ export default function GallerySection() {
                 }}
               >
                 {/* When real images exist, replace this div with next/image */}
-                <div className="img-placeholder w-full h-full gap-2 flex flex-col">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0d7c7c" strokeWidth="1.3" opacity="0.5">
-                    <rect x="3" y="3" width="18" height="18" rx="2" />
-                    <circle cx="8.5" cy="8.5" r="1.5" />
-                    <polyline points="21 15 16 10 5 21" />
-                  </svg>
-                  <span className="text-[12px]" style={{ color: 'var(--slate)' }}>{item.label}</span>
-                </div>
+                <Image
+                   src={item.src}
+                   alt={item.label}
+                   fill
+                   className="object-cover"
+                   sizes="(max-width: 768px) 50vw, 33vw"
+                />
               </div>
             </FadeUp>
           ))}
