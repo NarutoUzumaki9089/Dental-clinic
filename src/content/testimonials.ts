@@ -1,0 +1,58 @@
+import type { Testimonial } from '@/types'
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    id: '1',
+    name: 'Aditya Kulkarni',
+    location: 'Koregaon Park, Pune',
+    treatment: 'Root Canal Treatment',
+    rating: 5,
+    date: '2024-11',
+    text: 'I had delayed my root canal for years out of fear. Dr. Sharma made the entire process effortless and completely painless. I wish I had come earlier.',
+  },
+  {
+    id: '2',
+    name: 'Priya Nair',
+    location: 'Viman Nagar, Pune',
+    treatment: 'Pediatric Dentistry',
+    rating: 5,
+    date: '2024-10',
+    text: 'The clinic is spotless, the staff is incredibly warm, and Dr. Sharma takes genuine time to explain everything. My children actually look forward to their dental visits now.',
+  },
+  {
+    id: '3',
+    name: 'Rohan Mehta',
+    location: 'Baner, Pune',
+    treatment: 'Dental Implants',
+    rating: 5,
+    date: '2024-09',
+    text: 'My implant procedure was seamless. Sixteen months later, it feels completely natural. The follow-up care has been exceptional throughout.',
+  },
+  {
+    id: '4',
+    name: 'Sunita Rajan',
+    location: 'Kalyani Nagar, Pune',
+    treatment: 'Teeth Whitening',
+    rating: 5,
+    date: '2024-08',
+    text: 'I was nervous about whitening damaging my teeth but Dr. Sharma walked me through every step. The results were stunning — my confidence shot up instantly.',
+  },
+  {
+    id: '5',
+    name: 'Vikram Desai',
+    location: 'Kothrud, Pune',
+    treatment: 'Orthodontics',
+    rating: 5,
+    date: '2024-07',
+    text: 'Started clear aligners at 34 — never thought it was for adults too. Eight months in and the improvement is remarkable. The clinic makes every check-up feel easy.',
+  },
+  {
+    id: '6',
+    name: 'Ananya Bhosale',
+    location: 'Wakad, Pune',
+    treatment: 'General Dentistry',
+    rating: 5,
+    date: '2024-06',
+    text: 'Finally found a dentist I trust completely. Dr. Sharma is thorough without being alarmist. She recommended only what was truly necessary — nothing more.',
+  },
+]

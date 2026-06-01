@@ -1,0 +1,2 @@
+Replace this file with og-image.jpg (1200 x 630px) for Open Graph social sharing.
+The image should show the clinic name, doctor photo, and location — Koregaon Park, Pune.
