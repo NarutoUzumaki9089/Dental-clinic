@@ -36,7 +36,7 @@ export default function StickyMobileBar({ onBooking }: Props) {
         href={`https://wa.me/${CLINIC.whatsapp}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex-1 flex items-center justify-center gap-2 py-4 rounded-2xl text-[15px] font-semibold transition-all active:scale-95"
+        className="flex-[1.5] flex items-center justify-center gap-2 py-4 rounded-2xl text-[15px] font-semibold transition-all active:scale-95"
         style={{
           background: '#dcfce7',
           color: '#16a34a',
@@ -52,7 +52,7 @@ export default function StickyMobileBar({ onBooking }: Props) {
       {/* Book */}
       <button
         onClick={onBooking}
-        className="flex-[1.6] flex items-center justify-center py-4 rounded-2xl text-[15px] font-semibold text-white transition-all active:scale-95"
+        className="flex-[1.8] flex items-center justify-center py-4 rounded-2xl text-[15px] font-semibold text-white transition-all active:scale-95"
         style={{ background: 'var(--teal)' }}
       >
         Book Now

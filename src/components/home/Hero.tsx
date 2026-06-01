@@ -57,9 +57,14 @@ export default function Hero({ onBooking }: Props) {
             <div className="flex flex-wrap gap-3 mb-10">
               <a
                 href={`tel:${CLINIC.phone}`}
-                className="inline-flex items-center gap-2 bg-teal-DEFAULT hover:bg-teal-dark text-white
-                           font-medium text-[15px] px-7 py-3.5 rounded-xl transition-all duration-200
-                           hover:-translate-y-0.5 hover:shadow-xl hover:shadow-teal-DEFAULT/30"
+                className="inline-flex items-center gap-2 font-medium text-[15px] px-7 py-3.5 rounded-xl
+                transition-all duration-200 hover:-translate-y-0.5"
+                style={{
+                  background: 'rgba(255,255,255,0.12)',
+                  color: 'white',
+                  border: '1.5px solid rgba(255,255,255,0.28)',
+                  backdropFilter: 'blur(8px)',
+                       }}
               >
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3">
                   <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.4 10a19.79 19.79 0 01-3.07-8.67A2 2 0 013.31 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
@@ -93,7 +98,7 @@ export default function Hero({ onBooking }: Props) {
 
             {/* Trust chips */}
             <div className="flex flex-wrap gap-2">
-              {['MDS Qualified', '16+ Years Experience', 'Painless Procedures', 'Family-Friendly'].map((t) => (
+              {[ 'MDS Qualified',`${CLINIC.doctor.experience} Experience`,  'Painless Procedures',  'Family-Friendly',].map((t) => (
                 <span
                   key={t}
                   className="text-[12px] font-medium px-3.5 py-1.5 rounded-full"
@@ -134,7 +139,7 @@ export default function Hero({ onBooking }: Props) {
                 </svg>
               </div>
               <div>
-                <div className="text-[18px] font-semibold text-navy leading-none">8,400+</div>
+                <div className="text-[18px] font-semibold text-navy leading-none">{CLINIC.stats[1]?.value}</div>
                 <div className="text-[12px] mt-1" style={{ color: 'var(--slate)' }}>Happy patients</div>
               </div>
             </div>
@@ -144,7 +149,7 @@ export default function Hero({ onBooking }: Props) {
               className="absolute -right-4 top-12 rounded-2xl px-4 py-3"
               style={{ background: 'var(--teal)', boxShadow: '0 12px 32px rgba(13,124,124,0.35)' }}
             >
-              <div className="text-[20px] font-bold text-white leading-none">16+</div>
+              <div className="text-[20px] font-bold text-white leading-none"> {CLINIC.doctor.experience}</div>
               <div className="text-[11px] mt-1 font-medium" style={{ color: 'rgba(255,255,255,0.8)' }}>Years of care</div>
             </div>
           </div>
